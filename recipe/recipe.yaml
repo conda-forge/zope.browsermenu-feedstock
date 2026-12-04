@@ -29,7 +29,6 @@ requirements:
     - setuptools
   run:
     - python >=${{ python_min }}
-    - setuptools
     - zope.browser
     - zope.component >=3.7
     - zope.configuration
